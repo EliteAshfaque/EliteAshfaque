@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Ashfaque Ansari
 
-### Senior Mobile Application Developer | React.js | React Native | Flutter | TypeScript
+### Senior Mobile Application Developer | React Native | Flutter | React.js | TypeScript
 
 Mobile and Frontend Developer with **6+ years of experience** building scalable, responsive, and production-ready applications across mobile and web platforms.
 
@@ -19,12 +19,12 @@ Currently expanding my expertise in **Next.js, advanced React architecture, and 
 - 🌐 Experienced in React.js, JavaScript, TypeScript, Vue.js, and modern frontend development.
 - 🏗️ Strong understanding of Clean Architecture, reusable components, and scalable application structures.
 - 🔌 Experienced in REST APIs, WebSockets, third-party integrations, and real-time communication.
-- 🔐 Experience with secure authentication, payment integrations, and application security.
+- 🔐 Interested in secure authentication, payment integrations, and application security.
 - 🔭 Currently working on **Lumera E-commerce**, focusing on full-stack application development.
-- 🤝 Interested in collaborating on **Wasal Food Delivery Partner** and other innovative projects.
+- 🤝 Looking to collaborate on **Wasal Food Delivery Partner** and other innovative projects.
 - 🌱 Currently learning Next.js, advanced React concepts, and backend development.
 - 📍 Dubai, United Arab Emirates.
-- 📫 Email: **ansariasfak693@gmail.com**
+- 📫 Email: [ansariasfak693@gmail.com](mailto:ansariasfak693@gmail.com)
 
 ---
 
@@ -46,28 +46,220 @@ Currently expanding my expertise in **Next.js, advanced React architecture, and 
 - TanStack Query
 - Tailwind CSS
 - Bootstrap
-- Frontend Performance Optimization
 - Form Handling and Data Validation
+- Frontend Performance Optimization
 
 ### 📱 Mobile Application Development
 
+#### ⚛️ React Native Ecosystem
+
 - React Native
-- Expo
-- Flutter
-- Dart
-- Android and iOS Development
-- Jetpack Compose and Kotlin fundamentals
-- BLoC and GetX
+- React Native CLI
+- Expo & Expo Router
+- Expo SDK & Expo Modules
+- React Navigation
+- Native Modules & Native Integrations
+- React Native New Architecture
+- Fabric Renderer
+- TurboModules & JSI
+- Hermes JavaScript Engine
+- Metro Bundler
+- NativeWind
+- React Native Reanimated
+- React Native Gesture Handler
+- React Native MMKV
+- AsyncStorage
+- React Native WebView
+- React Native Permissions
+- React Native Device Information
+
+#### 🦋 Flutter Ecosystem
+
+- Flutter & Dart
+- BLoC & Cubit
+- GetX
+- Provider
 - Clean Architecture
-- Offline-First Applications
+- Feature-Based Architecture
+- Flutter Widgets & Custom UI
+- Platform Channels
+- Native Android & iOS Integrations
+
+#### 🏗️ Mobile Architecture & State Management
+
+- Clean Architecture
+- MVVM Architecture
+- Feature-Based Architecture
+- Modular Application Architecture
+- Redux Toolkit
+- Zustand
+- Context API
+- TanStack Query
+- BLoC & GetX
+- Dependency Injection
+- Repository Pattern
+- Offline-First Architecture
+- Local State & Persistent Storage
+- API Caching & Data Synchronization
+
+#### 🔥 Firebase & Backend Services
+
 - Firebase Authentication
-- Firebase Cloud Messaging
+- Firebase Cloud Messaging (FCM)
+- Firebase Analytics
 - Firebase Crashlytics
-- Push Notifications
+- Firebase Performance Monitoring
+- Firebase Remote Config
+- Firebase App Check
+- Cloud Firestore
+- Firebase Realtime Database
+- Firebase Storage
+- Firebase App Distribution
+- Cloud Functions for Firebase
+
+#### 🔔 Push Notifications & Communication
+
+- Firebase Cloud Messaging (FCM)
+- Expo Notifications
+- Local Notifications
+- Scheduled Notifications
+- Background Notifications
+- Notification Permissions
 - Deep Linking
-- Google Maps and GPS Integration
+- Universal Links
+- Android App Links
+- Notification Navigation
+- OneSignal Integration
+- Real-Time Communication
+- WebSockets
+- Socket.IO
+
+#### 📊 Analytics, Monitoring & Crash Reporting
+
+- Firebase Analytics
+- Firebase Crashlytics
+- Firebase Performance Monitoring
+- Google Analytics
+- Sentry
+- Application Usage Tracking
+- User Engagement Analytics
+- Event Tracking
+- Crash Monitoring
+- Error Tracking
+- Application Performance Monitoring
+
+#### 🗺️ Maps, Location & Geolocation
+
+- Google Maps SDK
+- React Native Maps
+- Google Maps API
+- Flutter Google Maps
+- Geolocation Services
+- GPS Tracking
+- Background Location
+- Google Places API
+- Google Directions API
+- Distance Matrix API
+- Location Permissions
+- Live Location Tracking
+- Map Markers & Polylines
+- Route Tracking & Navigation
+
+#### 💳 Payment Gateway & Financial Integrations
+
+- Razorpay Integration
+- Stripe Integration
+- Payment Gateway Integration
+- Secure Payment Processing
+- Payment Intent & Checkout Flows
+- Payment Status Verification
+- Transaction History
+- Wallet Integration
+- Deposit & Withdrawal Workflows
+- Payment Webhooks
+- 3D Secure Authentication
+- Google Pay Integration
+- Apple Pay Integration
+- Sandbox & Production Payment Testing
+
+#### 🔐 Mobile Security & Authentication
+
+- Firebase Authentication
+- JWT Authentication
+- OAuth 2.0
 - Biometric Authentication
-- App Store and Google Play Deployment
+- Face ID & Touch ID
+- Secure Token Management
+- iOS Keychain
+- Android Keystore
+- Secure Storage
+- Certificate Pinning
+- SSL/TLS
+- API Security
+- Role-Based Access Control
+- Encrypted Local Storage
+- App Permissions Management
+
+#### 💾 Local Storage & Offline Support
+
+- AsyncStorage
+- MMKV
+- SQLite
+- Realm
+- Hive
+- Shared Preferences
+- Secure Storage
+- Offline Data Persistence
+- Local Database Management
+- Data Synchronization
+- Network Connectivity Monitoring
+- API Response Caching
+
+#### 🧪 Testing & Quality Assurance
+
+- Jest
+- React Native Testing Library
+- Flutter Testing
+- Unit Testing
+- Widget Testing
+- Integration Testing
+- End-to-End Testing
+- Detox
+- Maestro
+- API Testing with Postman
+- Debugging & Performance Profiling
+
+#### 🛠️ Native Development & Build Tools
+
+- Android Studio
+- Xcode
+- Visual Studio Code
+- Gradle
+- CocoaPods
+- Android SDK
+- iOS SDK
+- Kotlin Fundamentals
+- Swift Fundamentals
+- Native Android & iOS Configuration
+- Environment Configuration
+- App Signing & Certificates
+
+#### 🚀 Deployment & CI/CD
+
+- Google Play Console
+- Apple App Store Connect
+- TestFlight
+- Android APK & AAB Builds
+- iOS Archive & IPA Builds
+- Expo EAS Build
+- Expo EAS Submit
+- Fastlane
+- GitHub Actions
+- CI/CD Pipelines
+- App Versioning
+- Code Signing
+- Production Releases
+- App Store Deployment
 
 ### ⚙️ Backend Development & API Integration
 
@@ -75,6 +267,7 @@ Currently expanding my expertise in **Next.js, advanced React architecture, and 
 - Express.js
 - RESTful APIs
 - WebSockets
+- Socket.IO
 - Real-Time Data Communication
 - Authentication and Authorization
 - MongoDB
@@ -84,18 +277,25 @@ Currently expanding my expertise in **Next.js, advanced React architecture, and 
 - Payment Gateway Integration
 - API Testing with Postman
 
-### 🏗️ Architecture & Engineering
+---
+
+## 🏗️ Architecture & Engineering Practices
 
 - Clean Architecture
+- MVVM Architecture
 - Feature-Based Architecture
 - Modular Application Development
 - Reusable Components
-- State Management
 - Separation of Concerns
+- Repository Pattern
+- State Management
+- Dependency Injection
 - Error Handling
 - Performance Optimization
 - Secure API Communication
+- Responsive UI Development
 - Git and Version Control
+- Code Reviews
 - Agile Development Practices
 
 ---
@@ -106,6 +306,7 @@ Currently expanding my expertise in **Next.js, advanced React architecture, and 
 
 Currently working on a full-stack e-commerce application.
 
+**Key Areas:**
 - Developing and completing frontend and backend features.
 - Building responsive and reusable UI components.
 - Implementing application functionality and API integrations.
@@ -118,6 +319,7 @@ Currently working on a full-stack e-commerce application.
 
 Exploring and developing a food delivery partner application.
 
+**Key Areas:**
 - Working on mobile application development.
 - Building features for the food delivery ecosystem.
 - Improving application functionality and user experience.
@@ -170,7 +372,7 @@ Experience working on mobile application features, API integrations, application
 ### Mobile Development
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=flutter,android,swift" />
+  <img src="https://skillicons.dev/icons?i=react,flutter,dart,android,swift,kotlin,firebase" />
 </p>
 
 ### Backend & Databases
@@ -234,10 +436,11 @@ Experience working on mobile application features, API integrations, application
 ## 🎯 Currently Focusing On
 
 - Advanced React.js and React Native development.
+- React Native CLI and Expo ecosystem.
 - Next.js and modern full-stack web development.
 - TypeScript and scalable frontend architecture.
 - Node.js and backend application development.
-- Modern application architecture and performance optimization.
+- Modern mobile architecture and performance optimization.
 - AI-powered features and LLM integration in applications.
 
 ---
