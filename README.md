@@ -1,11 +1,12 @@
 # Ashfaque Ansari
 
-**Senior Mobile Application Developer** · React Native · Flutter · React · TypeScript  
+**Senior Software Engineer** · Mobile & Frontend  
+React Native · Flutter · React · Next.js · TypeScript  
 Dubai, United Arab Emirates
 
-I build production mobile and web products that stay fast, structured, and shippable. Six years across fintech, crypto trading, commerce, and delivery — from feature architecture through store release.
+I build the product on both surfaces: **mobile apps** and **frontend web**. React Native and Flutter for iOS and Android. React, Next.js, and TypeScript for the browser. Six years across fintech, crypto trading, commerce, and delivery — architecture, UI, and release.
 
-Currently taking that same product work into **Next.js and full-stack development**, while shipping **Lumera** and **Wasal**.
+Now extending that into **full-stack development**, while shipping **Lumera** and **Wasal**.
 
 [Email](mailto:ansariasfak693@gmail.com) · [GitHub](https://github.com/EliteAshfaque)
 
@@ -15,9 +16,9 @@ Currently taking that same product work into **Next.js and full-stack developmen
 
 | | |
 | --- | --- |
-| **Mobile products** | React Native (CLI and Expo) and Flutter apps with clean architecture, offline storage, and store-ready releases. |
-| **Product frontend** | React and TypeScript interfaces — reusable UI, real-time data, and performance work. |
-| **Integrations that carry the product** | REST, WebSockets, Firebase, maps, payments, and auth — wired so the app still behaves when the network does not. |
+| **Frontend** | React, Next.js, and TypeScript. Reusable UI, real-time screens, responsive layout, and performance. |
+| **Mobile** | React Native (CLI and Expo) and Flutter. Clean architecture, offline storage, and store-ready iOS and Android releases. |
+| **Shared product layer** | REST, WebSockets, Firebase, maps, payments, and auth — the same integrations behind the web app and the mobile app. |
 
 ---
 
@@ -62,7 +63,7 @@ Also on GitHub: [PDF Master](https://github.com/EliteAshfaque/Pdf_master) (Flutt
 
 **Languages** — JavaScript, TypeScript, Dart, with working use of Kotlin, Swift, Python, and Java.
 
-**Web** — React, Next.js, Vue, HTML, CSS, Tailwind, Redux Toolkit, Zustand, TanStack Query.
+**Frontend** — React, Next.js, Vue, HTML, CSS, Tailwind, Redux Toolkit, Zustand, TanStack Query, responsive layout.
 
 **Mobile** — React Native, Expo, React Navigation, Reanimated, MMKV, Flutter, BLoC, GetX, Provider.
 
@@ -99,18 +100,19 @@ Also on GitHub: [PDF Master](https://github.com/EliteAshfaque/Pdf_master) (Flutt
 
 ## How I build
 
-- Feature-based structure and a repository boundary around APIs, so UI stays replaceable.
+- One product, two clients: the same API and state rules behind the React frontend and the React Native or Flutter app.
+- Feature-based structure and a repository boundary around APIs, so either UI can change without a rewrite.
 - Auth, payments, and local data treated as product risks, not afterthoughts.
-- Performance and crash reporting in the same conversation as the feature.
-- Small pull requests, review, and a release path that can actually ship to TestFlight or Play.
+- Performance on the web and crash reporting on mobile, in the same conversation as the feature.
+- Small pull requests, review, and a release path for the browser and for TestFlight or Play.
 
 ---
 
 ## Now
 
-- Finishing Lumera as a full-stack commerce app.
+- Frontend and mobile together on Lumera, through to a full-stack commerce release.
 - Next.js, advanced React architecture, and backend work.
-- React Native CLI and Expo, including the new architecture.
+- React Native CLI and Expo, including the new architecture, alongside the web app.
 - Practical AI and LLM features inside real products.
 
 > Build with purpose. Write clean code. Keep learning. Ship something people can use.
@@ -137,4 +139,4 @@ Also on GitHub: [PDF Master](https://github.com/EliteAshfaque/Pdf_master) (Flutt
 &nbsp;
 <a href="https://github.com/EliteAshfaque"><img src="https://img.shields.io/badge/GitHub-EliteAshfaque-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
-Dubai · open to collaboration on mobile products, frontend, and full-stack work.
+Dubai · software engineer for frontend and mobile · open to collaboration and full-stack work.
