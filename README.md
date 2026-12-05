@@ -1,460 +1,140 @@
-# 👋 Hi, I'm Ashfaque Ansari
+# Ashfaque Ansari
 
-### Senior Mobile Application Developer | React Native | Flutter | React.js | TypeScript
+**Senior Mobile Application Developer** · React Native · Flutter · React · TypeScript  
+Dubai, United Arab Emirates
 
-Mobile and Frontend Developer with **6+ years of experience** building scalable, responsive, and production-ready applications across mobile and web platforms.
+I build production mobile and web products that stay fast, structured, and shippable. Six years across fintech, crypto trading, commerce, and delivery — from feature architecture through store release.
 
-I specialize in React Native, Flutter, React.js, JavaScript, and TypeScript, with experience across fintech, cryptocurrency trading, e-commerce, and mobile application development.
+Currently taking that same product work into **Next.js and full-stack development**, while shipping **Lumera** and **Wasal**.
 
-I focus on writing clean, maintainable code, designing scalable application architectures, optimizing performance, and delivering excellent user experiences.
-
-Currently expanding my expertise in **Next.js, advanced React architecture, and full-stack development.**
-
----
-
-## 🚀 About Me
-
-- 💻 6+ years of experience in mobile and frontend application development.
-- 📱 Specialized in React Native, Flutter, Android, and iOS development.
-- 🌐 Experienced in React.js, JavaScript, TypeScript, Vue.js, and modern frontend development.
-- 🏗️ Strong understanding of Clean Architecture, reusable components, and scalable application structures.
-- 🔌 Experienced in REST APIs, WebSockets, third-party integrations, and real-time communication.
-- 🔐 Interested in secure authentication, payment integrations, and application security.
-- 🔭 Currently working on **Lumera E-commerce**, focusing on full-stack application development.
-- 🤝 Looking to collaborate on **Wasal Food Delivery Partner** and other innovative projects.
-- 🌱 Currently learning Next.js, advanced React concepts, and backend development.
-- 📍 Dubai, United Arab Emirates.
-- 📫 Email: [ansariasfak693@gmail.com](mailto:ansariasfak693@gmail.com)
+[Email](mailto:ansariasfak693@gmail.com) · [GitHub](https://github.com/EliteAshfaque)
 
 ---
 
-## 🧑‍💻 Technical Expertise
+## What I work on
 
-### 🌐 Frontend Development
-
-- React.js
-- Next.js
-- JavaScript (ES6+)
-- TypeScript
-- HTML5 and CSS3
-- Responsive Web Design
-- React Hooks and Custom Hooks
-- Component-Based Architecture
-- Redux Toolkit
-- Zustand
-- Context API
-- TanStack Query
-- Tailwind CSS
-- Bootstrap
-- Form Handling and Data Validation
-- Frontend Performance Optimization
-
-### 📱 Mobile Application Development
-
-#### ⚛️ React Native Ecosystem
-
-- React Native
-- React Native CLI
-- Expo & Expo Router
-- Expo SDK & Expo Modules
-- React Navigation
-- Native Modules & Native Integrations
-- React Native New Architecture
-- Fabric Renderer
-- TurboModules & JSI
-- Hermes JavaScript Engine
-- Metro Bundler
-- NativeWind
-- React Native Reanimated
-- React Native Gesture Handler
-- React Native MMKV
-- AsyncStorage
-- React Native WebView
-- React Native Permissions
-- React Native Device Information
-
-#### 🦋 Flutter Ecosystem
-
-- Flutter & Dart
-- BLoC & Cubit
-- GetX
-- Provider
-- Clean Architecture
-- Feature-Based Architecture
-- Flutter Widgets & Custom UI
-- Platform Channels
-- Native Android & iOS Integrations
-
-#### 🏗️ Mobile Architecture & State Management
-
-- Clean Architecture
-- MVVM Architecture
-- Feature-Based Architecture
-- Modular Application Architecture
-- Redux Toolkit
-- Zustand
-- Context API
-- TanStack Query
-- BLoC & GetX
-- Dependency Injection
-- Repository Pattern
-- Offline-First Architecture
-- Local State & Persistent Storage
-- API Caching & Data Synchronization
-
-#### 🔥 Firebase & Backend Services
-
-- Firebase Authentication
-- Firebase Cloud Messaging (FCM)
-- Firebase Analytics
-- Firebase Crashlytics
-- Firebase Performance Monitoring
-- Firebase Remote Config
-- Firebase App Check
-- Cloud Firestore
-- Firebase Realtime Database
-- Firebase Storage
-- Firebase App Distribution
-- Cloud Functions for Firebase
-
-#### 🔔 Push Notifications & Communication
-
-- Firebase Cloud Messaging (FCM)
-- Expo Notifications
-- Local Notifications
-- Scheduled Notifications
-- Background Notifications
-- Notification Permissions
-- Deep Linking
-- Universal Links
-- Android App Links
-- Notification Navigation
-- OneSignal Integration
-- Real-Time Communication
-- WebSockets
-- Socket.IO
-
-#### 📊 Analytics, Monitoring & Crash Reporting
-
-- Firebase Analytics
-- Firebase Crashlytics
-- Firebase Performance Monitoring
-- Google Analytics
-- Sentry
-- Application Usage Tracking
-- User Engagement Analytics
-- Event Tracking
-- Crash Monitoring
-- Error Tracking
-- Application Performance Monitoring
-
-#### 🗺️ Maps, Location & Geolocation
-
-- Google Maps SDK
-- React Native Maps
-- Google Maps API
-- Flutter Google Maps
-- Geolocation Services
-- GPS Tracking
-- Background Location
-- Google Places API
-- Google Directions API
-- Distance Matrix API
-- Location Permissions
-- Live Location Tracking
-- Map Markers & Polylines
-- Route Tracking & Navigation
-
-#### 💳 Payment Gateway & Financial Integrations
-
-- Razorpay Integration
-- Stripe Integration
-- Payment Gateway Integration
-- Secure Payment Processing
-- Payment Intent & Checkout Flows
-- Payment Status Verification
-- Transaction History
-- Wallet Integration
-- Deposit & Withdrawal Workflows
-- Payment Webhooks
-- 3D Secure Authentication
-- Google Pay Integration
-- Apple Pay Integration
-- Sandbox & Production Payment Testing
-
-#### 🔐 Mobile Security & Authentication
-
-- Firebase Authentication
-- JWT Authentication
-- OAuth 2.0
-- Biometric Authentication
-- Face ID & Touch ID
-- Secure Token Management
-- iOS Keychain
-- Android Keystore
-- Secure Storage
-- Certificate Pinning
-- SSL/TLS
-- API Security
-- Role-Based Access Control
-- Encrypted Local Storage
-- App Permissions Management
-
-#### 💾 Local Storage & Offline Support
-
-- AsyncStorage
-- MMKV
-- SQLite
-- Realm
-- Hive
-- Shared Preferences
-- Secure Storage
-- Offline Data Persistence
-- Local Database Management
-- Data Synchronization
-- Network Connectivity Monitoring
-- API Response Caching
-
-#### 🧪 Testing & Quality Assurance
-
-- Jest
-- React Native Testing Library
-- Flutter Testing
-- Unit Testing
-- Widget Testing
-- Integration Testing
-- End-to-End Testing
-- Detox
-- Maestro
-- API Testing with Postman
-- Debugging & Performance Profiling
-
-#### 🛠️ Native Development & Build Tools
-
-- Android Studio
-- Xcode
-- Visual Studio Code
-- Gradle
-- CocoaPods
-- Android SDK
-- iOS SDK
-- Kotlin Fundamentals
-- Swift Fundamentals
-- Native Android & iOS Configuration
-- Environment Configuration
-- App Signing & Certificates
-
-#### 🚀 Deployment & CI/CD
-
-- Google Play Console
-- Apple App Store Connect
-- TestFlight
-- Android APK & AAB Builds
-- iOS Archive & IPA Builds
-- Expo EAS Build
-- Expo EAS Submit
-- Fastlane
-- GitHub Actions
-- CI/CD Pipelines
-- App Versioning
-- Code Signing
-- Production Releases
-- App Store Deployment
-
-### ⚙️ Backend Development & API Integration
-
-- Node.js
-- Express.js
-- RESTful APIs
-- WebSockets
-- Socket.IO
-- Real-Time Data Communication
-- Authentication and Authorization
-- MongoDB
-- PostgreSQL
-- Firebase
-- Third-Party API Integration
-- Payment Gateway Integration
-- API Testing with Postman
+| | |
+| --- | --- |
+| **Mobile products** | React Native (CLI and Expo) and Flutter apps with clean architecture, offline storage, and store-ready releases. |
+| **Product frontend** | React and TypeScript interfaces — reusable UI, real-time data, and performance work. |
+| **Integrations that carry the product** | REST, WebSockets, Firebase, maps, payments, and auth — wired so the app still behaves when the network does not. |
 
 ---
 
-## 🏗️ Architecture & Engineering Practices
+## Selected work
 
-- Clean Architecture
-- MVVM Architecture
-- Feature-Based Architecture
-- Modular Application Development
-- Reusable Components
-- Separation of Concerns
-- Repository Pattern
-- State Management
-- Dependency Injection
-- Error Handling
-- Performance Optimization
-- Secure API Communication
-- Responsive UI Development
-- Git and Version Control
-- Code Reviews
-- Agile Development Practices
+### Wasal Food Delivery
+Multi-app delivery platform: customer, driver, restaurant, admin, and API in one workspace.
 
----
+TypeScript · Expo / React Native · NestJS · Drizzle · Postgres · Upstash
 
-## 🚀 Current Projects
+[Repository](https://github.com/EliteAshfaque/Food-Delivery)
 
-### 🛒 Lumera E-commerce
+### Lumera E-commerce
+Full-stack commerce product: client, dashboard, and server, with the UI and API work aimed at a production release.
 
-Currently working on a full-stack e-commerce application.
+React · JavaScript · Express · PostgreSQL
 
-**Key Areas:**
-- Developing and completing frontend and backend features.
-- Building responsive and reusable UI components.
-- Implementing application functionality and API integrations.
-- Improving application architecture and performance.
-- Working towards a complete production-ready application.
+[Live demo](https://ecommerce-chi-umber-49.vercel.app) · [Repository](https://github.com/EliteAshfaque/Ecommerce)
 
-🔗 **Repository:** [Lumera E-commerce](https://github.com/EliteAshfaque/Ecommerce)
+### UPTX — Cryptocurrency trading
+Flutter trading app covering spot, futures, and copy-trading flows, with live market data and wallet movements.
 
-### 🍔 Wasal Food Delivery Partner
+Flutter · Dart · BLoC · GetX · REST · WebSockets · Firebase
 
-Exploring and developing a food delivery partner application.
+[Repository](https://github.com/EliteAshfaque/Uptx)
 
-**Key Areas:**
-- Working on mobile application development.
-- Building features for the food delivery ecosystem.
-- Improving application functionality and user experience.
-- Interested in collaboration and future enhancements.
+### Stream Board
+Live React dashboard for a high-frequency event stream: pause and resume, filters, KPI cards, latency, and a public GitHub activity panel. English and French, light and dark.
 
-🔗 **Repository:** [Wasal Food Delivery](https://github.com/EliteAshfaque/Food-Delivery)
+React · TypeScript
+
+[Live demo](https://stream-board-beta.vercel.app) · [Repository](https://github.com/EliteAshfaque/Stream-Board)
+
+### Product work outside this profile
+Mobile features, API integration, and UI on **Ooumph**, **Vocal Chinese**, and **Mishi Music**.
+
+Also on GitHub: [PDF Master](https://github.com/EliteAshfaque/Pdf_master) (Flutter, Firebase) and [Mini Gallery](https://mini-galary.vercel.app).
 
 ---
 
-## ⭐ Featured Projects
+## Stack
 
-### 📈 UPTX – Cryptocurrency Trading Application
+**Languages** — JavaScript, TypeScript, Dart, with working use of Kotlin, Swift, Python, and Java.
 
-A cryptocurrency trading application developed using Flutter.
+**Web** — React, Next.js, Vue, HTML, CSS, Tailwind, Redux Toolkit, Zustand, TanStack Query.
 
-**Key Contributions:**
-- Developed mobile application features for cryptocurrency trading.
-- Integrated REST APIs and WebSockets for real-time communication.
-- Implemented state management using BLoC and GetX.
-- Worked on spot trading, futures, and copy trading workflows.
-- Integrated Firebase services and authentication.
-- Implemented deposit and withdrawal-related application workflows.
+**Mobile** — React Native, Expo, React Navigation, Reanimated, MMKV, Flutter, BLoC, GetX, Provider.
 
-**Technologies:** Flutter, Dart, BLoC, GetX, REST APIs, WebSockets, Firebase.
+**Backend & data** — Node.js, Express, NestJS, REST, Socket.IO, MongoDB, PostgreSQL, Firebase, Firestore.
 
-### 📱 Other Application Projects
+**Release** — Play Console, App Store Connect, TestFlight, EAS, Fastlane, GitHub Actions, Gradle, CocoaPods.
 
-- Ooumph
-- Vocal Chinese
-- Mishi Music
+**Quality** — Jest, React Native Testing Library, Flutter tests, Detox, Maestro, Postman, Sentry, Crashlytics.
 
-Experience working on mobile application features, API integrations, application architecture, and user interface development.
+<details>
+<summary>Mobile platform, payments, maps, and security</summary>
+
+<br>
+
+**Architecture** — Clean Architecture, MVVM, feature modules, repository pattern, dependency injection, offline-first sync.
+
+**React Native platform** — New Architecture, Fabric, TurboModules, JSI, Hermes, Metro, NativeWind, Gesture Handler, WebView, native modules.
+
+**Firebase** — Auth, Cloud Messaging, Analytics, Crashlytics, Performance, Remote Config, App Check, Firestore, Realtime Database, Storage, App Distribution, Cloud Functions.
+
+**Notifications & links** — FCM, Expo Notifications, local and scheduled notifications, deep links, Universal Links, Android App Links, OneSignal.
+
+**Maps** — Google Maps, React Native Maps, Places, Directions, Distance Matrix, live location, markers, polylines, route tracking.
+
+**Payments** — Razorpay, Stripe, Google Pay, Apple Pay, payment intents, webhooks, 3-D Secure, wallet deposit and withdrawal flows.
+
+**Security** — JWT, OAuth 2.0, biometrics, Keychain, Keystore, secure storage, certificate pinning, SSL/TLS, role-based access.
+
+**Storage** — AsyncStorage, MMKV, SQLite, Realm, Hive, Shared Preferences, encrypted local storage, API caching.
+
+</details>
 
 ---
 
-## 🧰 Languages & Technologies
+## How I build
 
-### Programming Languages
+- Feature-based structure and a repository boundary around APIs, so UI stays replaceable.
+- Auth, payments, and local data treated as product risks, not afterthoughts.
+- Performance and crash reporting in the same conversation as the feature.
+- Small pull requests, review, and a release path that can actually ship to TestFlight or Play.
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=javascript,typescript,dart,python,java,kotlin,html,css" />
+---
+
+## Now
+
+- Finishing Lumera as a full-stack commerce app.
+- Next.js, advanced React architecture, and backend work.
+- React Native CLI and Expo, including the new architecture.
+- Practical AI and LLM features inside real products.
+
+> Build with purpose. Write clean code. Keep learning. Ship something people can use.
+
+---
+
+## GitHub
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=EliteAshfaque&show_icons=true&hide_border=true&bg_color=0d1117&title_color=e6edf3&icon_color=7ee787&text_color=c9d1d9" alt="GitHub stats" />
+  &nbsp;
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EliteAshfaque&layout=compact&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=c9d1d9" alt="Most used languages" />
 </p>
 
-### Frontend Development
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,redux,tailwind,bootstrap" />
-</p>
-
-### Mobile Development
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,flutter,dart,android,swift,kotlin,firebase" />
-</p>
-
-### Backend & Databases
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,firebase" />
-</p>
-
-### Tools & Development Environment
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,postman,figma,docker,jenkins,vscode,androidstudio,apple" />
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,flutter,dart,nodejs,firebase,android,apple" alt="Core stack" />
 </p>
 
 ---
 
-## 📊 GitHub Statistics
+## Contact
 
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=EliteAshfaque&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
-</p>
+<a href="mailto:ansariasfak693@gmail.com"><img src="https://img.shields.io/badge/Email-ansariasfak693%40gmail.com-111111?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Ashfaque" /></a>
+&nbsp;
+<a href="https://github.com/EliteAshfaque"><img src="https://img.shields.io/badge/GitHub-EliteAshfaque-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EliteAshfaque&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
-</p>
-
----
-
-## 🔥 GitHub Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=EliteAshfaque&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
-</p>
-
----
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=EliteAshfaque&theme=tokyo-night&hide_border=true" alt="GitHub Contribution Activity Graph" />
-</p>
-
----
-
-## 🤝 Connect With Me
-
-<p align="left">
-  <a href="https://github.com/EliteAshfaque">
-    <img src="https://img.shields.io/badge/GitHub-EliteAshfaque-181717?style=for-the-badge&logo=github" alt="GitHub" />
-  </a>
-  <a href="mailto:ansariasfak693@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
-
----
-
-## 🎯 Currently Focusing On
-
-- Advanced React.js and React Native development.
-- React Native CLI and Expo ecosystem.
-- Next.js and modern full-stack web development.
-- TypeScript and scalable frontend architecture.
-- Node.js and backend application development.
-- Modern mobile architecture and performance optimization.
-- AI-powered features and LLM integration in applications.
-
----
-
-## 💡 My Development Philosophy
-
-> Build with purpose. Write clean code. Keep learning. Solve real problems. Deliver meaningful products.
-
----
-
-<p align="center">
-  <b>Thanks for visiting my GitHub profile!</b>
-</p>
-
-<p align="center">
-  Feel free to explore my repositories, check out my projects, and connect with me.
-</p>
+Dubai · open to collaboration on mobile products, frontend, and full-stack work.
