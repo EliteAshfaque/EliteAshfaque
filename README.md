@@ -119,16 +119,56 @@ Also on GitHub: [PDF Master](https://github.com/EliteAshfaque/Pdf_master) (Flutt
 
 ---
 
-## GitHub
+## Languages & tools
 
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=EliteAshfaque&show_icons=true&hide_border=true&bg_color=0d1117&title_color=e6edf3&icon_color=7ee787&text_color=c9d1d9" alt="GitHub stats" />
-  &nbsp;
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EliteAshfaque&layout=compact&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=c9d1d9" alt="Most used languages" />
+### Programming languages
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=javascript,typescript,dart,python,java,kotlin,html,css" alt="JavaScript, TypeScript, Dart, Python, Java, Kotlin, HTML, CSS" />
 </p>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,flutter,dart,nodejs,firebase,android,apple" alt="Core stack" />
+### Frontend
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,redux,tailwind,bootstrap" alt="React, Next.js, Vue, Redux, Tailwind, Bootstrap" />
+</p>
+
+### Mobile
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,flutter,dart,android,swift,kotlin,firebase" alt="React Native, Flutter, Dart, Android, Swift, Kotlin, Firebase" />
+</p>
+
+### Backend & databases
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,firebase" alt="Node.js, Express, MongoDB, PostgreSQL, Firebase" />
+</p>
+
+### Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,postman,figma,docker,jenkins,vscode,androidstudio,apple" alt="Git, GitHub, Postman, Figma, Docker, Jenkins, VS Code, Android Studio, Apple" />
+</p>
+
+---
+
+## GitHub
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=EliteAshfaque&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
+</p>
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EliteAshfaque&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=EliteAshfaque&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=EliteAshfaque&theme=tokyo-night&hide_border=true" alt="GitHub contribution activity" />
 </p>
 
 ---
