@@ -2,169 +2,256 @@
 
 ### Senior Mobile Application Developer | React.js | React Native | Flutter | TypeScript
 
-Mobile and frontend developer with **6+ years of experience** building responsive, scalable, and production-ready applications across mobile and web platforms.
+Mobile and Frontend Developer with **6+ years of experience** building scalable, responsive, and production-ready applications across mobile and web platforms.
 
-I specialize in developing high-quality applications using React Native, Flutter, React.js, JavaScript, and TypeScript. My experience includes fintech, cryptocurrency trading, e-commerce, and mobile application development, with a strong focus on clean architecture, performance, reusable components, and user experience.
+I specialize in React Native, Flutter, React.js, JavaScript, and TypeScript, with experience across fintech, cryptocurrency trading, e-commerce, and mobile application development.
 
-Currently expanding my expertise in **Next.js, modern React architecture, and full-stack development.**
+I focus on writing clean, maintainable code, designing scalable application architectures, optimizing performance, and delivering excellent user experiences.
+
+Currently expanding my expertise in **Next.js, advanced React architecture, and full-stack development.**
 
 ---
 
 ## 🚀 About Me
 
-- 💻 Experienced in building cross-platform mobile applications for Android and iOS.
-- 🌐 Developing modern web applications using React.js, TypeScript, and JavaScript.
-- 📱 Strong background in Flutter, React Native, and mobile application architecture.
-- 🛠️ Experienced with REST APIs, WebSockets, authentication, state management, and third-party integrations.
-- 🔐 Interested in secure, scalable, and maintainable application development.
-- 🔭 Currently working on **Lumera E-commerce**, focusing on completing frontend and backend features.
-- 🤝 Looking to collaborate on **Wasal Food Delivery Partner** and other interesting mobile or web projects.
-- 🌱 Currently learning Next.js, advanced React concepts, and full-stack development.
-- 📍 Based in Dubai, UAE.
-- 📫 Reach me at: [**ansariasfak693@gmail.com**](mailto\:ansariasfak693@gmail.com)
+- 💻 6+ years of experience in mobile and frontend application development.
+- 📱 Specialized in React Native, Flutter, Android, and iOS development.
+- 🌐 Experienced in React.js, JavaScript, TypeScript, Vue.js, and modern frontend development.
+- 🏗️ Strong understanding of Clean Architecture, reusable components, and scalable application structures.
+- 🔌 Experienced in REST APIs, WebSockets, third-party integrations, and real-time communication.
+- 🔐 Experience with secure authentication, payment integrations, and application security.
+- 🔭 Currently working on **Lumera E-commerce**, focusing on full-stack application development.
+- 🤝 Interested in collaborating on **Wasal Food Delivery Partner** and other innovative projects.
+- 🌱 Currently learning Next.js, advanced React concepts, and backend development.
+- 📍 Dubai, United Arab Emirates.
+- 📫 Email: **ansariasfak693@gmail.com**
 
 ---
 
-## 🧑‍💻 What I Do
+## 🧑‍💻 Technical Expertise
 
-### Frontend Development
+### 🌐 Frontend Development
 
-- React.js and TypeScript
-- JavaScript (ES6+)
+- React.js
 - Next.js
-- HTML5, CSS3, and responsive UI development
-- Reusable component architecture
-- React Hooks and custom hooks
-- Redux Toolkit, Zustand, and Context API
-- TanStack Query and API integration
-- Frontend performance optimization
+- JavaScript (ES6+)
+- TypeScript
+- HTML5 and CSS3
+- Responsive Web Design
+- React Hooks and Custom Hooks
+- Component-Based Architecture
+- Redux Toolkit
+- Zustand
+- Context API
+- TanStack Query
+- Tailwind CSS
+- Bootstrap
+- Frontend Performance Optimization
+- Form Handling and Data Validation
 
-### Mobile Application Development
+### 📱 Mobile Application Development
 
-- React Native and Expo
-- Flutter and Dart
-- Android and iOS application development
+- React Native
+- Expo
+- Flutter
+- Dart
+- Android and iOS Development
+- Jetpack Compose and Kotlin fundamentals
+- BLoC and GetX
 - Clean Architecture
-- BLoC, GetX, and mobile state management
-- Firebase Authentication, FCM, and Crashlytics
-- Push notifications and deep linking
-- Offline-first application development
-- Google Maps and GPS integration
-- Secure authentication and biometric features
-- App deployment and store release workflows
+- Offline-First Applications
+- Firebase Authentication
+- Firebase Cloud Messaging
+- Firebase Crashlytics
+- Push Notifications
+- Deep Linking
+- Google Maps and GPS Integration
+- Biometric Authentication
+- App Store and Google Play Deployment
 
-### Backend & API Integration
+### ⚙️ Backend Development & API Integration
 
-- Node.js and Express.js
-- RESTful API integration
-- WebSockets and real-time communication
-- Authentication and authorization
-- MongoDB and PostgreSQL
+- Node.js
+- Express.js
+- RESTful APIs
+- WebSockets
+- Real-Time Data Communication
+- Authentication and Authorization
+- MongoDB
+- PostgreSQL
 - Firebase
-- Third-party API integration
-- Payment gateway integration
+- Third-Party API Integration
+- Payment Gateway Integration
+- API Testing with Postman
+
+### 🏗️ Architecture & Engineering
+
+- Clean Architecture
+- Feature-Based Architecture
+- Modular Application Development
+- Reusable Components
+- State Management
+- Separation of Concerns
+- Error Handling
+- Performance Optimization
+- Secure API Communication
+- Git and Version Control
+- Agile Development Practices
 
 ---
 
-## 📌 Featured Projects
+## 🚀 Current Projects
 
 ### 🛒 Lumera E-commerce
 
-A full-stack e-commerce application currently under development.
+Currently working on a full-stack e-commerce application.
 
-- Developing frontend and backend features.
-- Building modern and responsive user interfaces.
-- Working on application functionality and API integration.
-- Improving the overall user experience and application architecture.
+- Developing and completing frontend and backend features.
+- Building responsive and reusable UI components.
+- Implementing application functionality and API integrations.
+- Improving application architecture and performance.
+- Working towards a complete production-ready application.
 
-🔗 [View Lumera E-commerce Repository](https://github.com/EliteAshfaque/Ecommerce)
+🔗 **Repository:** [Lumera E-commerce](https://github.com/EliteAshfaque/Ecommerce)
 
 ### 🍔 Wasal Food Delivery Partner
 
-A food delivery partner application project.
+Exploring and developing a food delivery partner application.
 
-- Exploring and developing features for the food delivery ecosystem.
-- Working on mobile application functionality and user experience.
-- Interested in collaborating on additional features and improvements.
+- Working on mobile application development.
+- Building features for the food delivery ecosystem.
+- Improving application functionality and user experience.
+- Interested in collaboration and future enhancements.
 
-🔗 [View Wasal Food Delivery Repository](https://github.com/EliteAshfaque/Food-Delivery)
-
-### 📈 UPTX Crypto Trading Application
-
-A cryptocurrency trading application built with Flutter.
-
-- Developed mobile application features for crypto trading.
-- Worked with REST APIs and WebSockets for real-time data.
-- Implemented application architecture and state management.
-- Worked on trading-related features, authentication, and financial workflows.
-
-Technologies: Flutter, Dart, BLoC, GetX, REST APIs, WebSockets, Firebase.
+🔗 **Repository:** [Wasal Food Delivery](https://github.com/EliteAshfaque/Food-Delivery)
 
 ---
 
-## 🧰 Languages and Technologies
+## ⭐ Featured Projects
+
+### 📈 UPTX – Cryptocurrency Trading Application
+
+A cryptocurrency trading application developed using Flutter.
+
+**Key Contributions:**
+- Developed mobile application features for cryptocurrency trading.
+- Integrated REST APIs and WebSockets for real-time communication.
+- Implemented state management using BLoC and GetX.
+- Worked on spot trading, futures, and copy trading workflows.
+- Integrated Firebase services and authentication.
+- Implemented deposit and withdrawal-related application workflows.
+
+**Technologies:** Flutter, Dart, BLoC, GetX, REST APIs, WebSockets, Firebase.
+
+### 📱 Other Application Projects
+
+- Ooumph
+- Vocal Chinese
+- Mishi Music
+
+Experience working on mobile application features, API integrations, application architecture, and user interface development.
+
+---
+
+## 🧰 Languages & Technologies
 
 ### Programming Languages
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=javascript,typescript,dart,python,java,kotlin,html,css](https://skillicons.dev/icons?i=javascript,typescript,dart,python,java,kotlin,html,css)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=javascript,typescript,dart,python,java,kotlin,html,css" />
+</p>
 
-### Frontend & Mobile
+### Frontend Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=react,nextjs,vue,flutter,android,swift,redux,tailwind,bootstrap](https://skillicons.dev/icons?i=react,nextjs,vue,flutter,android,swift,redux,tailwind,bootstrap)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,redux,tailwind,bootstrap" />
+</p>
+
+### Mobile Development
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=flutter,android,swift" />
+</p>
 
 ### Backend & Databases
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,firebase](https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,firebase)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,firebase" />
+</p>
 
-### Tools & Platforms
+### Tools & Development Environment
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,postman,figma,docker,jenkins,vscode,androidstudio](https://skillicons.dev/icons?i=git,github,postman,figma,docker,jenkins,vscode,androidstudio)" /> \</p>
-
----
-
-## 🏗️ Architecture & Development Practices
-
-- Clean Architecture
-- Feature-based project structure
-- Reusable and maintainable components
-- Separation of concerns
-- State management and data flow
-- API integration and error handling
-- Performance optimization
-- Responsive and accessible UI development
-- Git-based collaboration and code reviews
-- Agile development practices
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,postman,figma,docker,jenkins,vscode,androidstudio,apple" />
+</p>
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=EliteAshfaque&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=EliteAshfaque\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" alt="GitHub statistics" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=EliteAshfaque&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=EliteAshfaque\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top programming languages" /> \</p>
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=EliteAshfaque&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
+</p>
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=EliteAshfaque&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=EliteAshfaque\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak" /> \</p>
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EliteAshfaque&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+</p>
+
+---
+
+## 🔥 GitHub Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=EliteAshfaque&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
 
 ---
 
 ## 📈 Contribution Activity
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=EliteAshfaque&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=EliteAshfaque\&theme=tokyo-night\&hide_border=true)" alt="GitHub contribution activity graph" />
-\</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=EliteAshfaque&theme=tokyo-night&hide_border=true" alt="GitHub Contribution Activity Graph" />
+</p>
 
 ---
 
 ## 🤝 Connect With Me
 
-\<p align="left">   \<a href="[https://github.com/EliteAshfaque](https://github.com/EliteAshfaque)">     \<img src="[https://img.shields.io/badge/GitHub-EliteAshfaque-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-EliteAshfaque-181717?style=for-the-badge\&logo=github)" alt="GitHub" />   \</a>   \<a href="mailto\:ansariasfak693\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />   \</a>   \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a> \</p>
+<p align="left">
+  <a href="https://github.com/EliteAshfaque">
+    <img src="https://img.shields.io/badge/GitHub-EliteAshfaque-181717?style=for-the-badge&logo=github" alt="GitHub" />
+  </a>
+  <a href="mailto:ansariasfak693@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
 
 ---
 
-## 💡 Personal Motto
+## 🎯 Currently Focusing On
 
-> Build with purpose. Write clean code. Keep learning. Deliver meaningful products.
+- Advanced React.js and React Native development.
+- Next.js and modern full-stack web development.
+- TypeScript and scalable frontend architecture.
+- Node.js and backend application development.
+- Modern application architecture and performance optimization.
+- AI-powered features and LLM integration in applications.
 
 ---
 
-\<p align="center">
-&#x20; \<i>Thanks for visiting my profile! Feel free to explore my repositories and connect with me.\</i>
-\</p>
+## 💡 My Development Philosophy
+
+> Build with purpose. Write clean code. Keep learning. Solve real problems. Deliver meaningful products.
+
+---
+
+<p align="center">
+  <b>Thanks for visiting my GitHub profile!</b>
+</p>
+
+<p align="center">
+  Feel free to explore my repositories, check out my projects, and connect with me.
+</p>
